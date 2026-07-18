@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.token
+secrets/
+credentials/
+service-account*.json
+
+# Runtime / logs
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Ingestion runtime artifacts
+storage/jobs/
+storage/tmp/
+storage/uploads/
+storage/artifacts/
+storage/helper_ingest_jobs/
+
+# Backups / snapshots
+qdrant_backups/
+qdrant_backups_archive/
+*.snapshot
+*.sha256
+*.bak
+*.bak_*
+*.bak_revision_key_*
+code_backups/
+
+# Customer / source documents
+*.doc
+*.docx
+*.pdf
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.csv
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Large ML / vector / db files
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.db
+*.sqlite
+*.sqlite3
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

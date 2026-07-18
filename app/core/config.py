@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     text_llm_provider: str = "botengine"
     ocr_provider: str = "botengine"
 
-    botengine_base_url: str = "http://botengine.amerandish.ir/v1"
+    botengine_base_url: str = "http://botengine.example.ir/v1"
     botengine_api_key: str
     botengine_timeout_seconds: int = 300
 
